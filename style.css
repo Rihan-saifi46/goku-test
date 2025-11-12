@@ -1,0 +1,207 @@
+*{
+    padding: 0; margin: 0; box-sizing: border-box;
+}
+@font-face {
+    font-family: one;
+    src:url(font/Titania-Regular.ttf);
+}
+@font-face {
+    font-family: jun;
+    src: url(font/JunigardenSerif_PERSONAL_USE_ONLY.otf);
+}
+.page1{
+    height: 100vh; width: 98.5vw; position: relative;background-image: url(./img/3.jpg); justify-content: center;
+    background-color: #f9f9f9; padding-top: 1.3vw; display: flex; align-items: center;flex-direction: row;
+    background-position: center; background-repeat: no-repeat; background-size: cover; flex-wrap: wrap;
+}
+.blur{
+    height: 100%; width: 100%; position: absolute; top: 0; backdrop-filter: blur(15px);
+}
+nav{
+    height: 8vw; width: 35vw; font-size: 5vw; text-transform: uppercase;
+    font-family: one; display: flex; align-items: center; -webkit-text-fill-color: transparent;
+   background-clip: text; -webkit-background-clip: text; background-image: url(./img/f.jpg); background-position: center;  z-index: 99; 
+    background-size: cover;
+}
+.page1>section{
+    width: 100%; height: calc(100vh - 9vw);  display: flex; 
+ }
+ .l{
+    width: 53%; height: 100%;  display: flex; gap: 1.7vw; font-family: jun;
+    background: linear-gradient(90deg, #f9f9f9 1%, #7096d1 70%); -webkit-background-clip: text;
+    background-clip: text;  -webkit-text-fill-color: transparent;
+    flex-direction: column; padding-top: 4vw; align-items: center; z-index: 99;
+}
+.l>p:nth-child(1){
+   font-size: 5.2vw; -webkit-text-fill-color: transparent;background-position: center;  z-index: 99;
+   background-size: cover; background-clip: text; -webkit-background-clip: text; background-image: url(./img/7.jpg);
+   text-transform: uppercase;
+}
+.l>p:nth-child(2){
+   font-size: 1.5vw;  width: 72%;
+}
+.l>p:nth-child(3){
+   font-size: 1vw;
+}
+.r{
+    width: 48%; height: 100%;  display: flex; align-items: center;
+    padding-left: 4vw;
+}
+.r>img{
+    width: 80%; object-fit: cover;  z-index: 999;
+}
+/* @media (max-width:600px){
+    .page1{
+        padding-top: 9vw; height: 70vh;
+    }
+    nav{
+        height: 25vw; width: 100%; font-size: 10vw; white-space: nowrap;
+        -webkit-text-fill-color: transparent; z-index: 99;background-size: cover;
+         background-clip: text; -webkit-background-clip: text; background-image: url(./img/4.jpg); background-position: center; border: 2px solid black; 
+    
+    }
+    .page1>section{
+        height: calc(70vh - 25vw); width: 100%; z-index: 999; display: flex;
+        flex-direction: column; position: relative;  border: 2px solid black;
+    }
+    .l{
+        height: 50%; width: 100%;  position: absolute; bottom: 0;
+        background: linear-gradient(90deg, #f9f9f9 -2%, #2565c5 70%); 
+        -webkit-background-clip: text;
+        background-clip: text;
+         -webkit-text-fill-color: transparent;
+    }
+    .l>p:nth-child(1){
+        font-size: 10vw; background-size: cover; background-clip: text; -webkit-background-clip: text; background-image: url(./img/o.jpg); -webkit-text-fill-color: transparent;background-position: center;
+    }
+    .l>p:nth-child(2){
+        font-size: 3vw;
+    }
+    .l>p:nth-child(3){
+        font-size: 2vw;
+    }
+    .r{
+        height: 50%; width: 100%; position: absolute; top: 0; display: flex;
+        justify-content: center;
+    }
+    .r>img{
+        width: 70%; height: 100%; object-fit: 100% 100%;  
+    }
+} */
+.page2{
+   position: relative;  background-image: url(./img/8.jpg); background-position: center; background-repeat: no-repeat; background-size: 100% 100%; height: 110vh; 
+}
+.blur2{
+   height: 100%; width: 100%; backdrop-filter: blur(10px); display: flex; justify-content: space-around; 
+   position: absolute; top: 0; left: 0; padding-top: 8vw;
+}
+.cards{
+    height: 67vh; width: 23vw;  border-radius: 20px;
+   position: relative;
+}
+.img{
+    background-image: url(./img/f.jpg); background-position: center; background-size: 100% 100%;
+    opacity: .6; height: 110%; width: 100%;  filter: blur(3px);  transform: perspective(1000px) rotatex(55deg)
+    rotateY(10deg) translateY(30px);
+}
+.img1{
+    background-image: url(./img/th.jpg); background-size: 100% 100%;
+}
+.img3{
+    background-image: url(./img/o.jpg); background-size: 100% 100%;
+}
+.cards>img{
+    height: 100%; width: 100%; object-fit: 100% 100%; position: absolute; top: 0;
+    transform: translatey(-40px); left: 2vw; filter: drop-shadow(0 10px 10px #f9f9f9);
+}
+.crd2>img{
+    left: 0;
+}
+
+.about{
+    height: 100%; width: 60%; border: 2px saddlebrown solid; position: absolute; right: 0; 
+    background-color: rgba(255, 255, 255, 0.317); backdrop-filter: blur(10px); font-family: jun;
+    padding: 8vw 6vw;
+}
+.about>p:nth-child(1){
+    font-size: 5vw;
+}
+.about>p:nth-child(3){
+    font-size: 5vw;
+}
+.about>p:nth-child(2){
+    font-size: 1.2vw; width:80%;
+}
+.about>p:nth-child(4){
+    font-size: 1.2vw; width:80%;
+}
+.about>button:nth-child(5){
+    font-size: 1.2vw; width:80%;
+}
+
+.page3{
+ overflow: hidden; position: relative;
+     background-image: url(./img/o.jpg); background-position: center; 
+    background-repeat: no-repeat; background-size: cover; backdrop-filter: blur(15px); -webkit-backdrop-filter: blur(5px);
+}
+.bb{
+  height: 100%; width: 100%;  display: flex; flex-direction: column; gap: 2vw; justify-content: center;
+  position: absolute; top: 0; padding-bottom: 8vw;
+}
+.inner{
+    height: 33vh; width: 110%; 
+    transform: rotate(-6deg);
+}
+.img-con{
+    height: 100%; width: 100%; display: flex;
+    justify-content: center; gap: 2vw; animation: move 8s linear  infinite;
+}
+.img-con>img{
+    height: 100%; width: 40vw !important; object-fit: cover; border-radius: 10px;
+}
+/* @media (max-width:600px){
+    .inner{
+        height: 25vh; width: 100%; 
+    }
+    .bb{
+        gap: 8vw;
+    }
+    .img-con{
+        height: 100%; width: 100%; display: flex;  gap: 4vw;
+    }
+    .img-con>img{
+        height: 100%; width: 30vw !important; 
+    }
+} */
+
+
+.con22{
+    animation: move1 9s linear  infinite;
+}
+.con33{
+    animation: move2 10s linear  infinite;
+}
+@keyframes move {
+    0%{
+        transform: translate(50%);
+    }
+    100%{
+        transform: translate(-75%);
+    }
+}
+@keyframes move2 {
+    0%{
+        transform: translate(50%);
+    }
+    100%{
+        transform: translate(-75%);
+    }
+}
+@keyframes move1 {
+    0%{
+        transform: translate(-50%);
+    }
+    100%{
+        transform: translate(75%);
+    }
+}
